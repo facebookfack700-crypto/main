@@ -13,7 +13,7 @@
 | `tools/build-districts.js` | `api/districts.json` → `districts.js` বানায় |
 | `bot/telegram-bot.js` | Telegram বট (কোনো npm প্যাকেজ লাগে না) |
 | `bot/README.md` | বট চালানোর নিয়ম |
-| `script_1_meta.js`, `script_2_sample.js`, `meta-feni.js`, `sample-feni.js` | নোয়াখালী/ফেনীর ছোট মেটা/নমুনা ফাইল |
+| `script_1_meta.js`, `script_2_sample.js` | শুরুর মেটা/নমুনা (index.html সরাসরি লোড করে; জেলার meta/sample আসে ডেটা রিপো থেকে) |
 | `DATA_STATUS.md` | পুরো ডেটা সেটআপের ইতিহাস ও বিস্তারিত |
 | `LICENSE` | লাইসেন্স |
 
