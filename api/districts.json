@@ -59,6 +59,16 @@
    "unionExample": "জগন্নাথপুর"
   },
   {
+   "slug": "cumilla-debidwar",
+   "district": "কুমিল্লা",
+   "bn": "দেবিদ্বার",
+   "division": "চট্টগ্রাম",
+   "base": "https://facebookfack700-crypto.github.io/Bangladesh-voter-database-3/cumilla/debidwar/data/",
+   "meta": "https://facebookfack700-crypto.github.io/Bangladesh-voter-database-3/cumilla/debidwar/meta-cumilla4.js",
+   "sample": "https://facebookfack700-crypto.github.io/Bangladesh-voter-database-3/cumilla/debidwar/sample-cumilla4.js",
+   "unionExample": "মাধাইয়া বাজার"
+  },
+  {
    "slug": "kushtia",
    "district": "কুষ্টিয়া",
    "bn": "কুষ্টিয়া",
