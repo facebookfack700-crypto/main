@@ -471,6 +471,16 @@
    "unionExample": "হবির বাড়ী"
   },
   {
+   "slug": "mymensingh7",
+   "district": "ময়মনসিংহ",
+   "bn": "ত্রিশাল",
+   "division": "ময়মনসিংহ",
+   "base": "https://facebookfack700-crypto.github.io/Bangladesh-voter-database-3/mymensingh/mymensingh7/data/",
+   "meta": "https://facebookfack700-crypto.github.io/Bangladesh-voter-database-3/mymensingh/mymensingh7/meta-mymensingh7.js",
+   "sample": "https://facebookfack700-crypto.github.io/Bangladesh-voter-database-3/mymensingh/mymensingh7/sample-mymensingh7.js",
+   "unionExample": "বৈলর"
+  },
+  {
    "slug": "magura",
    "district": "মাগুরা",
    "bn": "মাগুরা",
