@@ -25,8 +25,8 @@
 
 ## লাইভ
 
-- সাইট: `https://facebookfack700-crypto.github.io/Bangladesh-votar-gov/`
-- JSON API: `https://facebookfack700-crypto.github.io/Bangladesh-votar-gov/api/districts.json`
+- সাইট: `https://facebookfack700-crypto.github.io/main/`
+- JSON API: `https://facebookfack700-crypto.github.io/main/api/districts.json`
 
 ## কীভাবে ব্যবহার
 
