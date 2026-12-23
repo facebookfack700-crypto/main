@@ -301,6 +301,16 @@
    "unionExample": "ওয়ার্ড নং-০১ (তারাব পৌরসভা)"
   },
   {
+   "slug": "narayanganj4",
+   "district": "নারায়ণগঞ্জ",
+   "bn": "নারায়ণগঞ্জ-৪ (সদর)",
+   "division": "ঢাকা",
+   "base": "https://facebookfack700-crypto.github.io/Bangladesh-voter-database-11/narayanganj/narayanganj4/data/",
+   "meta": "https://facebookfack700-crypto.github.io/Bangladesh-voter-database-11/narayanganj/narayanganj4/meta-narayanganj4.js",
+   "sample": "https://facebookfack700-crypto.github.io/Bangladesh-voter-database-11/narayanganj/narayanganj4/sample-narayanganj4.js",
+   "unionExample": "নারায়নগঞ্জ"
+  },
+  {
    "slug": "nilphamari",
    "district": "নীলফামারী",
    "bn": "নীলফামারী",
