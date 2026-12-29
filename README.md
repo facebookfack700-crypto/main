@@ -1,4 +1,4 @@
-# Voter Search BD — Main System
+# Shadow voter information Bangladesh — Main System
 
 এই রিপোতে ভোটার সার্চ সিস্টেমের সবকিছু একসাথে আছে: ওয়েবসাইট, JSON API, Telegram bot আর টুলস।
 
